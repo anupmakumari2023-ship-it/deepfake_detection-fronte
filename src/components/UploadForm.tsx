@@ -73,7 +73,8 @@ export default function UploadForm({ onPrediction, loading, setLoading }: Upload
       const formData = new FormData()
       formData.append('file', file)
 
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/predict`, {
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'
+      const response = await fetch(`${baseUrl}/predict`, {
         method: 'POST',
         body: formData,
       })
