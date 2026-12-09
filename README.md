@@ -6,6 +6,10 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS_3.4-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat&logo=vercel&logoColor=white)](https://deepfake-detection-frontend.vercel.app/)
+[![Backend API](https://img.shields.io/badge/Backend-deepfake__detection--backend-blue)](https://github.com/anupmakumari2023-ship-it/deepfake_detection-backend)
+
+> **Live Demo:** [deepfake-detection-frontend.vercel.app](https://deepfake-detection-frontend.vercel.app/)  
 > A modern, responsive Next.js 14 web application providing drag-and-drop media ingestion, real-time confidence visualizations, and interactive Grad-CAM explainability heatmaps for deepfake forensics.
 
 ---
@@ -112,8 +116,8 @@ deepfake_detection-frontend/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/kanupma93-sketch/deepfake_detection-frontend.git
-cd deepfake_detection-frontend
+git clone https://github.com/anupmakumari2023-ship-it/deepfake_detection-fronte.git
+cd deepfake_detection-fronte
 ```
 
 ### 2. Install Dependencies
@@ -160,5 +164,6 @@ npm run start
 
 **Anupma Kumari**  
 *B.Tech Computer Science and Business Systems, Vellore Institute of Technology (VIT)*  
-- **GitHub:** [@kanupma93-sketch](https://github.com/kanupma93-sketch)  
-- **Email:** suryamsolarpvtltd@gmail.com
+- **GitHub:** [@anupmakumari2023-ship-it](https://github.com/anupmakumari2023-ship-it)  
+- **Backend API Repo:** [deepfake_detection-backend](https://github.com/anupmakumari2023-ship-it/deepfake_detection-backend)  
+- **Email:** [kanupma93@gmail.com](mailto:kanupma93@gmail.com)
